@@ -15,8 +15,8 @@ export const projectsData: Project[] = [
     emoji: "🧮",
     desc: "A modern interactive calculator web application built with React.",
     tags: ["React", "JavaScript", "CSS"],
-    liveUrl: "https://phumipat-2005.github.io/react-calculator",
-    repoUrl: "https://github.com/Phumipat-2005/react-calculator",
+    liveUrl: "https://kurono-motomu.github.io/react-calculator",
+    repoUrl: "https://github.com/Kurono-Motomu/react-calculator",
   },
   {
     id: "parallel-lingo",
@@ -24,6 +24,6 @@ export const projectsData: Project[] = [
     emoji: "📟",
     desc: "A modern interactive language learning web application built with Next.js.",
     tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    repoUrl: "https://github.com/Phumipat-2005/parallel-lingo",
+    repoUrl: "https://github.com/Kurono-Motomu/parallel-lingo",
   },
 ];

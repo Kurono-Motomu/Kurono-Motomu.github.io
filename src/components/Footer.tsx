@@ -3,7 +3,7 @@ export const Footer = () => {
     <footer>
       <div className="social-links">
         <a
-          href="https://github.com/Phumipat-2005"
+          href="https://github.com/Kurono-Motomu"
           target="_blank"
           rel="noreferrer"
           className="btn-link"
