@@ -11,12 +11,12 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     id: "calc",
-    name: "React Calculator",
+    name: "Web Calculator",
     emoji: "🧮",
     desc: "A modern interactive calculator web application built with React.",
     tags: ["React", "JavaScript", "CSS"],
-    liveUrl: "https://kurono-motomu.github.io/react-calculator",
-    repoUrl: "https://github.com/Kurono-Motomu/react-calculator",
+    liveUrl: "https://kurono-motomu.github.io/web-calculator",
+    repoUrl: "https://github.com/Kurono-Motomu/web-calculator",
   },
   {
     id: "parallel-lingo",
